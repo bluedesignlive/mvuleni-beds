@@ -1,8 +1,8 @@
 :HL["/mvuleni-beds/_next/static/media/9d5a263311222317-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/mvuleni-beds/_next/static/media/e4af272ccee01ff0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/mvuleni-beds/_next/static/css/3ef883465d1c9f4c.css","style"]
+:HL["/mvuleni-beds/_next/static/css/922b3b0b4f358aa1.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"bases-sleigh","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"shop","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
-0:{"b":"WTdIi0Ro6m8II0uS6Z3Oa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1IaJbkW0BHESs_hq8dG4Z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
